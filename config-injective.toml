@@ -24,12 +24,12 @@ home_chain = true
 whitelist_clients = [
     "07-tendermint-5",    # → cosmoshub-4
     "07-tendermint-19",   # → osmosis-1
-    "07-tendermint-126",  # → secret-4
+    # "07-tendermint-126",  # → secret-4
     "07-tendermint-216",  # → phoenix-1
     "07-tendermint-233",  # → neutron-1
     "07-tendermint-256",  # → dydx-mainnet-1
     "07-tendermint-328",  # → agoric-3
-    "07-tendermint-329",  # → interwoven-1
+    # "07-tendermint-329",  # → interwoven-1
     "07-tendermint-330",  # → zigchain-1
 ]
 blacklist_clients = []
@@ -197,46 +197,46 @@ state_scan_timeout = 600
 [chains.excluded_sequences]
 channel-255 = ["18677"]  # PFM to dungeon-1 channel-5320 seq 193; timeout expired, we don't relay dungeon
 
-[[chains]]
-name = "secretnetwork"
-chain_id = "secret-4"
-rpcs = [
-    "https://shade-open-rpc.lavenderfive.com:443"
-]
-rests = [
-    "https://secretnetwork-api.lavenderfive.com",
-    "https://rest.lavenderfive.com:443/secretnetwork",
-]
-home_chain = false
-# Active client on secret-4 tracking injective-1: 07-tendermint-49
-whitelist_clients = ["07-tendermint-49"]
-blacklist_clients = []
-whitelist_connections = []
-blacklist_connections = []
-whitelist_channels = []
-blacklist_channels = []
-state_refresh_interval = 1200
-state_scan_timeout = 600
+# [[chains]]
+# name = "secretnetwork"
+# chain_id = "secret-4"
+# rpcs = [
+#     "https://shade-open-rpc.lavenderfive.com:443"
+# ]
+# rests = [
+#     "https://secretnetwork-api.lavenderfive.com",
+#     "https://rest.lavenderfive.com:443/secretnetwork",
+# ]
+# home_chain = false
+# # Active client on secret-4 tracking injective-1: 07-tendermint-49
+# whitelist_clients = ["07-tendermint-49"]
+# blacklist_clients = []
+# whitelist_connections = []
+# blacklist_connections = []
+# whitelist_channels = []
+# blacklist_channels = []
+# state_refresh_interval = 1200
+# state_scan_timeout = 600
 
-[[chains]]
-name = "initia"
-chain_id = "interwoven-1"
-rpcs = [
-    "https://s1.solva.solutions:8443/solva-internal/initia/rpc"
-]
-rests = [
-    "https://s1.solva.solutions/initia/lcd"
-]
-home_chain = false
-# Active client on interwoven-1 tracking injective-1: 07-tendermint-64
-whitelist_clients = ["07-tendermint-64"]
-blacklist_clients = []
-whitelist_connections = []
-blacklist_connections = []
-whitelist_channels = []
-blacklist_channels = []
-state_refresh_interval = 1200
-state_scan_timeout = 600
+# [[chains]]
+# name = "initia"
+# chain_id = "interwoven-1"
+# rpcs = [
+#     "https://s1.solva.solutions:8443/solva-internal/initia/rpc"
+# ]
+# rests = [
+#     "https://s1.solva.solutions/initia/lcd"
+# ]
+# home_chain = false
+# # Active client on interwoven-1 tracking injective-1: 07-tendermint-64
+# whitelist_clients = ["07-tendermint-64"]
+# blacklist_clients = []
+# whitelist_connections = []
+# blacklist_connections = []
+# whitelist_channels = []
+# blacklist_channels = []
+# state_refresh_interval = 1200
+# state_scan_timeout = 600
 
 [[chains]]
 name = "zigchain"
